@@ -1,15 +1,11 @@
 name: docs
-on:
-  push:
-    branches:
-      - main
-
+on: push
 permissions:
   contents: write
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@692973e3d937129bcbf40652eb9f2f61becf3332 # ratchet:actions/checkout@v4
       - name: Set up Python 3.12
